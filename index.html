@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: brown;
+        }
+        h1{
+            font-size: 5em;
+            margin-left: 140px;
+            margin-top: 80px;
+        }
+
+        .bttons{
+            display: flex;
+            gap: 20px;
+        }
+
+        
+        #btnincr{
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(169, 169, 11);
+            padding: 4px 20px;
+            color: white;
+            
+        }
+
+        #btndecr{
+
+            border: none;
+            border-radius: 5px;
+            background-color: blue;
+            padding: 4px 20px;
+            color: white;
+            
+
+        }
+
+        #btnreset{
+
+            border: none;
+            border-radius: 5px;
+            background-color: red;
+            padding: 4px 20px;
+            color: white;
+            
+
+        }
+        
+        .cnter{
+
+            border-radius: 20px;
+            padding: 5px 10px ;
+            margin-left: 40%;
+            width: 350px;
+            height: 350px;
+            background-color: white;
+            margin-top: 150px;
+            margin-right: 200px;
+            box-shadow: 2px 2px 10px black;
+        
+        }
+
+        #emoji{
+            font-size: 5em;
+            
+        }
+        .emoji{
+            margin-top: 30px;
+           
+            display:block;
+            margin-left: 120px;
+            margin-bottom:8px;
+          
+            width: 55px;
+            height: 55px;
+    }
+
+
+    /* @media (max-width: 390px)
+        {
+            .cnter{
+                width: 90%;
+                height: auto;
+                margin-top: 90px;
+                padding: 20px;
+            }
+
+            h1{
+                font-size: 3em;
+            }
+
+            #emoji{
+                font-size: 3.5em;
+            }
+
+            .bttons{
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            button{
+                width: 100%;
+                padding: 12px 0;
+            }
+        }
+
+        /* ========= VERY SMALL SCREENS (320px ↓) ========= */
+        /* @media (max-width: 320px)
+        {
+            h1{
+                font-size: 2.5em;
+            }
+            #emoji{
+                font-size: 3em;
+            }
+            .cnter{
+                width: 95%;
+            }
+        } */ 
+
+
+
+
+
+@media (max-width: 390px)
+{
+    .bttons{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cnter{
+
+        border-radius: 10px;
+        padding: 5px 10px ;
+        margin-left: 4px;
+        width: 320px;            
+        height: 400px;
+        background-color: white;
+        margin-top: 150px;
+        margin-right: 200px;
+        box-shadow: 2px 2px 10px black;
+        
+        }
+    }
+
+
+    /* @media (min-width: 390px)
+{
+    .bttons{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .cnter{
+
+        border-radius: 10px;
+        padding: 5px 10px ;
+        margin-left: 4px;
+        width: 320px;            
+        height: 400px;
+        background-color: white;
+        margin-top: 150px;
+        margin-right: 200px;
+        box-shadow: 2px 2px 10px black;
+        
+        }
+    } */
+</style>
+
+
+</head>
+<body>
+
+    
+   
+  <div class="cnter">
+
+    
+    
+    
+   <span id="emoji" class="emoji"></span>
+
+    <h1 id="counter"> 0 </h1>
+   
+     
+
+     
+
+
+    <div class="bttons">
+     <button id="btnincr">Incerement +</button>
+     <button id="btndecr">Decrement -</button>
+     <button id="btnreset">Reset</button>
+     </div>
+
+</div>
+   <script src="tasbix.js"></script>
+</body>
+</html>
